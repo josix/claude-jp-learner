@@ -1,0 +1,19 @@
+{
+  "name": "jp-learner",
+  "version": "0.1.0",
+  "description": "A 24-week Japanese listening and speaking learning plugin for Chinese-speaking learners, powered by Claude Code agents.",
+  "author": {
+    "name": "Wilson Wang"
+  },
+  "license": "MIT",
+  "keywords": [
+    "japanese",
+    "language-learning",
+    "listening",
+    "speaking",
+    "shadowing",
+    "JLPT",
+    "study-plan",
+    "claude-plugin"
+  ]
+}

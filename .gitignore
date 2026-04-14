@@ -1,0 +1,23 @@
+# Local Claude Code runtime state
+.claude/
+
+# Private learner state (schemas tracked, instance data not)
+storage/users.json
+storage/progress.json
+storage/daily_state.json
+storage/reviews.json
+
+# Conversation session export (personal content, not part of plugin)
+japanese_learning_claude_code_session_export.md
+
+# macOS
+.DS_Store
+
+# Editors
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs
+*.log

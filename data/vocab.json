@@ -1,0 +1,59 @@
+{
+  "vocab": [
+    {
+      "id": "vocab_001",
+      "kana": "こんにちは",
+      "kanji": "",
+      "romaji": "konnichiwa",
+      "meaning_zh": "你好（白天打招呼用）",
+      "level": "N5",
+      "topic": "greetings",
+      "example_jp": "こんにちは、田中さん！",
+      "example_zh": "你好，田中先生／小姐！"
+    },
+    {
+      "id": "vocab_002",
+      "kana": "ありがとう",
+      "kanji": "有難う",
+      "romaji": "arigatou",
+      "meaning_zh": "謝謝（非正式）；ありがとうございます 為正式說法",
+      "level": "N5",
+      "topic": "greetings",
+      "example_jp": "ありがとうございます、助かりました。",
+      "example_zh": "非常感謝，您幫了大忙。"
+    },
+    {
+      "id": "vocab_003",
+      "kana": "すみません",
+      "kanji": "済みません",
+      "romaji": "sumimasen",
+      "meaning_zh": "對不起／打擾一下／不好意思（多用途禮貌用語）",
+      "level": "N5",
+      "topic": "greetings",
+      "example_jp": "すみません、駅はどこですか？",
+      "example_zh": "不好意思，請問車站在哪裡？"
+    },
+    {
+      "id": "vocab_004",
+      "kana": "おねがいします",
+      "kanji": "お願いします",
+      "romaji": "onegaishimasu",
+      "meaning_zh": "拜託您了／麻煩您了",
+      "level": "N5",
+      "topic": "greetings",
+      "example_jp": "コーヒーをひとつ、おねがいします。",
+      "example_zh": "請給我一杯咖啡。"
+    },
+    {
+      "id": "vocab_005",
+      "kana": "わかりました",
+      "kanji": "分かりました",
+      "romaji": "wakarimashita",
+      "meaning_zh": "我明白了／好的（表示理解或同意）",
+      "level": "N5",
+      "topic": "basics",
+      "example_jp": "はい、わかりました。明日、行きます。",
+      "example_zh": "好的，我明白了。我明天去。"
+    }
+  ]
+}
